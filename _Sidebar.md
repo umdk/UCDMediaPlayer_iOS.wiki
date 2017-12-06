@@ -40,6 +40,8 @@
 - 8 [反馈和建议](8_Feedback#8)
 
 
-## [联系我们](https://www.ucloud.cn/)
+## [官网](https://www.ucloud.cn/)
+## [视频云UVideo](https://docs.ucloud.cn/video/uvideo/index)
 
+## Demo示例
 ![demo](images/vod_download.png)

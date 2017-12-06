@@ -42,6 +42,10 @@ _uMediaPlayer.scalingMode = MPMovieScalingModeAspectFit;
 #### 注意事项
 该方法只针对点播文件有效，对于直播无效
 
+#### 可用场景
+* 切换不同清晰度流的情况
+首先需要先记录当前播放的时间点`self.currentPlayTime=_uMediaPlayer.player.currentPlaybackTime;`，停止当前播放器的播放`[_uMediaPlayer.player shutdown];`，重新创建新的播放器，当收到`UCloudPlaybackIsPreparedToPlayDidChangeNotification`通知时，设置新的播放器的`currentPlaybackTime`.
+
 <a name="6.3"></a>
 ## 解码模式 
 
