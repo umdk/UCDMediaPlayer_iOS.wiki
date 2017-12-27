@@ -25,5 +25,5 @@
 
 <img src="images/work_ticket.png" width = "75%" height = "75%" alt="work_ticket" />
 
-[3]: https://github.com/umdk/UCDLive_Android/issues
+[3]: https://github.com/umdk/UCDLive_iOS/issues
 [4]: mailto:sdk_spt@ucloud.cn

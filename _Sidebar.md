@@ -28,6 +28,7 @@
     - [点播续播](6_features#6.2)
     - [缓冲设置](6_features#6.6)
     - [倍速播放](6_features#6.10)
+    - [音量控制](6_features#6.13)
 - 7 [常见问题](7_FAQ#7)
 	- [声音相关](audioSession)
 	- [超时说明](timeout)

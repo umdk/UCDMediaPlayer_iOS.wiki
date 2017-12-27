@@ -415,3 +415,15 @@ if (_uMediaPlayer.player) {
 [_uMediaPlayer.player thumbnailImageAtCurrentTime];
 ```
 
+<a name="6.13"></a>
+## 音量控制
+
+播放SDK提供音量控制的功能，可自由选择播放音量，不根据系统音量调节自己所需，可静音，可放大。
+
+### 1. 定义
+
+@property (nonatomic) float playbackVolume;
+
+### 2. 说明
+* 取值范围为0-2.0，1.0时为正常音量播放
+
