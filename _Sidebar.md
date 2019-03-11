@@ -39,10 +39,7 @@
 	- [m3u8直播频繁卡顿](hlsStalledd)
 	- [单实例播放不同源](oneInstance)
 - 8 [反馈和建议](8_Feedback#8)
-
-
-## [官网](https://www.ucloud.cn/)
-## [视频云UVideo](https://docs.ucloud.cn/video/uvideo/index)
+    提issues
 
 ## Demo示例
 ![demo](images/vod_download.png)
