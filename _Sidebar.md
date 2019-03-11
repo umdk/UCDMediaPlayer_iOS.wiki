@@ -39,7 +39,6 @@
 	- [m3u8直播频繁卡顿](hlsStalledd)
 	- [单实例播放不同源](oneInstance)
 - 8 [反馈和建议](8_Feedback#8)
-    提issues
 
 ## Demo示例
 ![demo](images/vod_download.png)
