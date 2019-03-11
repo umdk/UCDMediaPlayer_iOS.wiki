@@ -75,6 +75,6 @@ git clone https://github.com/umdk/UCDMediaPlayer_iOS.git --depth 1
 
 <a name="6"></a>
 ## 6. 反馈与建议
-- issue：[查看已有 issues 和提交 Bug 推荐][3]
+- issue：问题反馈或者交流
   请到https://github.com/umdk/UCDMediaPlayer_iOS/issues上提issues
 
