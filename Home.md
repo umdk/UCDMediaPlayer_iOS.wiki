@@ -75,12 +75,6 @@ git clone https://github.com/umdk/UCDMediaPlayer_iOS.git --depth 1
 
 <a name="6"></a>
 ## 6. 反馈与建议
-- 主 页：<https://www.ucloud.cn/>
 - issue：[查看已有 issues 和提交 Bug 推荐][3]
-- 邮 箱：[sdk_spt@ucloud.cn][4]
-- 电 话：4000188113
--  QQ  ：4000188113
+  请到https://github.com/umdk/UCDMediaPlayer_iOS/issues上提issues
 
-
-[3]: https://github.com/umdk/UCDMediaPlayer_iOS/issues
-[4]: mailto:sdk_spt@ucloud.cn
